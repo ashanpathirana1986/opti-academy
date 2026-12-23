@@ -1,0 +1,121 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><link rel="manifest" href="./manifest.webmanifest"><meta name="theme-color" content="#071f39"><link rel="apple-touch-icon" href="./icon-180.png"><link rel="icon" href="./icon-192.png"><title>Opti Academy | Optimist sailing simulator</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:white;background:#1599ba;font:15px Arial,sans-serif;user-select:none;overflow:hidden;--m:#58f5c5;--p:clamp(12px,2vw,32px);--nav:#031b35ee}button,input,select{font:inherit;color:inherit;cursor:pointer;touch-action:none}button,select,.panel,dialog{background:var(--nav);border:1px solid #ffffff89;border-radius:18px;box-shadow:0 4px 14px #00244022}button{display:flex;align-items:center;justify-content:center;gap:8px;padding:0 14px;height:48px;font-weight:bold}button:hover,button.active{background:#104b64;border-color:var(--m)}button:active{color:var(--m)}svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;flex:none}#sea{position:fixed;inset:0;width:100%;height:100%}.abs{position:fixed}.row{display:flex;align-items:center;gap:9px}#brand{top:var(--p);left:var(--p);padding:8px 10px 8px 17px;font-size:19px;font-weight:bold;letter-spacing:-.6px}#brand svg{width:34px;height:34px}#mode{font-size:14px;font-weight:normal;height:36px;border-color:#54f7d0aa;margin-left:8px}#mode svg{width:16px}#actions{top:var(--p);right:var(--p)}#actions button{width:47px;border-radius:50%}#compass{top:var(--p);left:50%;transform:translateX(-50%);width:min(29vw,410px);height:72px}#stats{left:var(--p);top:24%;padding:5px 15px;border-radius:23px}#stats div{display:grid;grid-template-columns:32px auto;align-items:center;column-gap:9px;padding:15px 0}#stats div+div{border-top:1px solid #ffffff38}#stats svg{grid-row:1/3;color:var(--m);width:27px;height:27px}small,label{font-size:11px;letter-spacing:1.2px;text-transform:uppercase;font-weight:bold;color:#c5dfef}#stats b{font-size:25px;margin-top:3px;font-variant-numeric:tabular-nums}i{font-style:normal;font-size:14px;font-weight:normal}#chart{top:17%;right:var(--p);border-radius:100%;width:clamp(185px,19vw,290px);aspect-ratio:1;height:auto;padding:0;border:2px solid white;overflow:hidden}#chart canvas{width:100%;height:100%}#chart.big{width:min(84vw,68vh);z-index:5;top:13%;right:50%;transform:translateX(50%)}#steer,#trim,#coach{bottom:calc(var(--p) + env(safe-area-inset-bottom))}#steer{left:var(--p)}#steer button{height:72px;width:88px;border:2px solid var(--m);border-radius:22px}#steer svg{width:38px;height:38px}#trim{right:var(--p);width:min(28vw,360px);padding:12px 18px}#trim label{display:flex;justify-content:space-between}#trim b{color:var(--m);font-size:14px}input{accent-color:var(--m);width:100%;margin:0;min-width:0;height:26px}#coach,#mission{left:50%;transform:translateX(-50%)}#coach{width:min(39vw,550px);padding:14px 18px;line-height:1.4;gap:14px}#coach strong{display:flex;align-items:center;gap:8px;color:var(--m);border-right:1px solid #ffffff55;padding-right:14px}#mission{top:calc(var(--p) + 80px);padding:7px 14px;font-size:14px;font-weight:bold;white-space:nowrap;color:var(--m)}#mission:empty{display:none}dialog{background:#071f39;color:white;width:min(470px,94vw);padding:24px;max-height:90dvh;overscroll-behavior:contain}dialog::backdrop{background:#02183166;backdrop-filter:blur(5px)}h2{margin:5px 0 20px}p{line-height:1.5;color:#dbebff}dialog button{width:100%;margin-top:9px;border-radius:13px;height:auto;padding:13px;text-align:left;justify-content:flex-start}button.primary{background:var(--m);color:#052643;justify-content:center}#close{float:right;width:35px;height:35px;margin:0;padding:0;justify-content:center;border-radius:100%}dialog label{display:flex;justify-content:space-between;align-items:center;margin-top:12px}output,dialog b{color:var(--m)}select{padding:7px}dialog small{display:block;line-height:1.4;letter-spacing:0;text-transform:none;font-size:13px;font-weight:normal;margin-top:4px}dialog details{padding:12px 0;border-top:1px solid #33516a}summary{cursor:pointer;font-weight:bold}
+@media(max-width:1150px){#brand span{display:none}#mode{margin:0}#coach{left:47%}#stats b{font-size:21px}}
+@media(max-width:850px),(max-height:550px){body{--p:10px;font-size:13px}#brand{padding:4px 6px;gap:3px}#brand svg{width:25px}#brand span{display:none}#mode{font-size:12px;padding:0 7px;height:30px;gap:3px}#actions{gap:5px}#actions button{width:36px;height:36px;padding:0}svg{width:18px;height:18px}#stats{padding:3px 9px;top:23%;border-radius:14px}#stats div{display:block;padding:8px 0}#stats b{display:block;font-size:17px}#stats svg{display:none}small,label{font-size:9px}i{font-size:11px}#chart{width:21vw;top:20%}#steer button{width:59px;height:54px;border-radius:16px}#trim{padding:6px 9px;width:29vw}#coach{font-size:12px;padding:9px;gap:5px}#coach strong{font-size:0;gap:0;padding-right:6px}#compass{height:50px;width:26vw}#mission{top:60px;font-size:11px}}
+@media(max-width:650px) and (orientation:portrait){#compass{top:62px;width:58vw;height:54px}#chart{width:31vw;top:19%}#stats{top:19%}#coach{left:50%;bottom:calc(84px + env(safe-area-inset-bottom));width:94vw;font-size:14px;padding:10px}#trim{width:52vw}#mission{top:119px}#actions button{width:32px;height:32px}#mode{max-width:119px}#brand{padding:2px 4px}}
+@media(max-height:550px){#chart{width:32vh}#stats div{padding:4px 0}#stats b{font-size:15px}#mission{top:56px;left:25%}#coach{width:41vw;left:47%}#trim svg{display:none}}
+#details{display:none}#chart.big+#details{display:block;right:50%;transform:translateX(50%);top:calc(13% + min(84vw,68vh) + 5px);z-index:6;padding:8px 14px;white-space:nowrap;font-size:13px}
+@media(max-width:380px){#actions{gap:3px}#actions button{width:29px;height:29px}#brand svg:first-child{display:none}#trim{width:50vw}}
+@media(min-width:851px) and (max-width:1020px){#actions button{width:40px;height:40px}#actions{gap:6px}#steer button{width:70px}#coach{font-size:13px}}
+@media(max-height:480px){#steer button{width:48px}#coach{font-size:11px}#stats{top:19%}#stats div{padding:3px 0}#actions button{width:31px;height:31px}}
+#windBar{left:50%;top:var(--p);transform:translateX(-50%);padding:6px 19px;gap:17px;display:flex;align-items:center;justify-content:center;border-color:#b8efef}
+#windBar div{display:grid;gap:4px;white-space:nowrap}#windBar small{font-size:10px}#windBar b{font-size:18px}
+#windBar svg{height:54px;width:54px;color:var(--m);background:#002039;border-radius:100%;border:1px solid #4f7787}
+#windFrom,#windSide{color:var(--m)}
+#mission{top:calc(var(--p) + 73px)}
+#man{left:var(--p);bottom:calc(var(--p) + 81px + env(safe-area-inset-bottom))}#man button{height:38px;width:88px;font-size:14px}
+#courses{position:fixed;top:calc(var(--p) + 62px);left:var(--p);height:35px;font-size:13px;border-color:#a6fff1}
+#courses svg{height:17px;width:17px}
+@media(max-width:1150px){#windBar{gap:10px;padding:4px 12px}#windBar b{font-size:15px}}
+@media(max-width:1020px){#man button{width:70px}}
+@media(max-width:850px),(max-height:550px){#windBar{gap:6px;padding:4px 8px}#windBar svg{width:38px;height:38px}#windBar b{font-size:13px}#windBar small{font-size:8px}#man{bottom:calc(var(--p) + 60px + env(safe-area-inset-bottom))}#man button{height:32px;width:59px;font-size:12px}#courses{top:57px;height:29px;font-size:11px;padding:0 9px}#mission{top:62px}#stats{top:max(90px,22%)}}
+@media(max-width:710px) and (orientation:portrait){#windBar{top:60px;left:63%;width:59%;gap:9px}#windBar svg{width:41px;height:41px}#mission{top:116px;left:50%}#courses{top:68px}#courses svg{display:none}#stats{top:151px}#chart{top:153px}#man{bottom:calc(163px + env(safe-area-inset-bottom))}#coach{min-height:58px;max-height:76px;font-size:13px}}
+@media(max-height:550px) and (orientation:landscape){#mission{left:50%;top:61px}#courses{top:56px}#stats{top:88px}#stats div{padding:3px 0}#stats div:last-child{display:none}#man button{width:48px}#windBar{left:51%}#steer button{width:48px}#stats b{font-size:14px}}
+@media(max-width:670px) and (orientation:landscape){#brand svg{display:none}#windBar{gap:4px}#windBar b{font-size:11px}#actions button{width:28px;height:28px}#mode{margin:0;font-size:11px}#man button,#steer button{width:43px}#coach{left:46%}}
+#deck{top:calc(var(--p) + 115px);right:var(--p);padding:6px 14px;font-size:13px;font-weight:bold;background:#04223a}#deck:empty{display:none}
+#training{right:var(--p);top:calc(var(--p) + 60px);height:34px;font-size:13px}
+.track{flex:1;position:relative;min-width:0}.track input{display:block}#tick{position:absolute;top:0;background:#57ffd1;width:3px;height:7px;border-radius:2px;pointer-events:none}
+#chart{top:max(17%,calc(var(--p) + 154px))}
+@media(max-width:850px),(max-height:550px){#training{top:56px;height:29px;font-size:11px;padding:0 10px}#deck{top:90px;font-size:11px;padding:4px 7px}#chart{top:119px}}
+@media(max-width:710px) and (orientation:portrait){#training{left:10px;right:auto;top:105px}#deck{top:145px}#chart{top:177px}}
+@media(max-height:450px){#chart{width:26vh}#deck{font-size:10px}}
+#chart.crossing:not(.big){top:49%;width:min(17vw,28vh)}
+@media(orientation:portrait){#chart.crossing:not(.big){width:28vw;top:53%}}
+#sea,#chart,#map{touch-action:none}
+#zoomReset{z-index:7;left:var(--p);bottom:calc(var(--p) + 134px + env(safe-area-inset-bottom));height:34px;font-size:13px;white-space:nowrap;border-color:var(--m)}
+@media(orientation:portrait){#zoomReset{bottom:calc(208px + env(safe-area-inset-bottom));font-size:11px}}@media(max-height:550px) and (orientation:landscape){#zoomReset{left:22%;bottom:22%;font-size:11px;height:28px}}
+#zoomReset[hidden]{display:none}
+#brand{padding-left:9px;gap:6px}
+#homeBtn{font-size:14px;height:40px;padding:0 11px;white-space:nowrap;border-color:var(--m);color:var(--m)}
+#mode{margin-left:0}
+dialog{overflow-y:auto;padding:0 20px 20px;touch-action:pan-y}
+dialog button,dialog select{touch-action:pan-y}
+dialog input{touch-action:pan-y}
+.bar{position:sticky;top:0;background:#071f39;z-index:2;display:flex;justify-content:space-between;align-items:center;padding:10px 0}
+.bar .goHome,.bar #close{margin:0;height:44px}
+.bar .goHome{width:auto;color:var(--m)}
+.bar #close{margin-left:auto;width:44px}
+.homeGrid{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.homeGrid button{display:block;margin:0;min-height:70px}
+#protest[hidden]{display:none}
+#protest{right:calc(var(--p) + 110px);top:calc(var(--p) + 57px);background:#822e39;border:1px solid #ffb9ac;height:43px;font-size:14px}
+#protest.alert{background:#ba2633}
+#steer button{width:99px;height:84px}
+#man{bottom:calc(var(--p) + 94px + env(safe-area-inset-bottom))}
+#man button{width:99px;height:46px}
+#trim{padding:8px 10px;width:min(31vw,430px)}
+#trim label{padding:0 6px}
+#trim button{height:46px;min-width:46px;padding:0 9px;font-size:14px;border-radius:14px;color:var(--m)}
+#sheet{height:49px;appearance:none;background:transparent}
+#sheet::-webkit-slider-runnable-track{height:9px;background:linear-gradient(to right,var(--m) var(--fill),#41617a var(--fill));border-radius:10px}
+#sheet::-webkit-slider-thumb{appearance:none;width:31px;height:31px;margin-top:-11px;background:var(--m);border:3px solid white;border-radius:50%}
+#sheet::-moz-range-thumb{width:27px;height:27px;background:var(--m);border:3px solid white;border-radius:50%}
+#sheet::-moz-range-track{height:9px;background:#41617a}
+#tick{height:10px}
+#zoomReset{bottom:calc(var(--p) + 150px + env(safe-area-inset-bottom))}
+#coach{width:36vw;left:48%}
+@media(max-width:1280px){#brand span{display:none}#coach{left:45%;width:38vw}}
+@media(max-width:1000px),(max-height:560px){
+#brand svg{display:none}#brand{padding:3px}
+#homeBtn{height:36px;font-size:12px;padding:0 7px}
+#mode{padding:0 7px;font-size:12px;height:36px}
+#steer button{height:68px;width:69px}
+#man{bottom:calc(var(--p) + 76px + env(safe-area-inset-bottom))}
+#man button{height:42px;width:69px}
+#protest{top:54px;right:calc(var(--p) + 88px);height:36px;font-size:12px;padding:0 9px}
+#trim{width:34vw;padding:6px 7px}
+#trim .row{gap:4px}#trim button{font-size:12px;padding:0 5px;min-width:39px;height:43px}
+#coach{font-size:12px;width:36vw;left:45%;padding:8px}
+#coach strong{display:none}
+}
+@media(max-width:750px) and (orientation:portrait){
+#brand{gap:3px}#mode{max-width:107px}
+#actions{gap:3px}#actions button{height:35px;width:35px}
+#protest{right:var(--p);top:auto;bottom:calc(175px + env(safe-area-inset-bottom));height:44px;min-width:96px;font-size:14px}
+#steer{gap:6px}#steer button{height:74px;width:min(18vw,78px)}
+#man{bottom:calc(175px + env(safe-area-inset-bottom));gap:6px}
+#man button{width:min(18vw,78px);height:44px}
+#coach{width:94vw;left:50%;bottom:calc(92px + env(safe-area-inset-bottom));min-height:72px;font-size:13px}
+#trim{width:calc(62vw - 32px);padding:6px 5px}
+#trim button{min-width:34px;padding:0 4px}
+#zoomReset{bottom:calc(228px + env(safe-area-inset-bottom))}
+#stats div{padding:5px 0}
+}
+@media(max-width:375px) and (orientation:portrait){#actions button{width:31px;height:34px}#mode{max-width:87px;font-size:11px}#homeBtn{font-size:11px}}
+@media(max-height:560px) and (orientation:landscape){
+#protest{top:auto;bottom:calc(90px + env(safe-area-inset-bottom));right:var(--p)}
+#steer button,#man button{width:clamp(52px,9vw,76px)}
+#coach{width:37vw;left:44%}
+#zoomReset{left:28%;bottom:24%}
+#stats{top:87px}#stats div{padding:3px 0}
+}
+@media(max-height:370px) and (orientation:landscape){#stats div:nth-child(3){display:none}#man button{height:36px}#steer button{height:61px}#man{bottom:77px}}
+</style>
+<canvas id="sea"></canvas>
+<div class="abs row panel" id="brand"><svg viewBox="0 0 36 36" stroke="none" style="stroke:none;fill:white"><path d="M18 2L4 25L18 22ZM21 4Q31 14 32 23L21 22Z"/><path fill="#58f5c5" d="M1 26Q17 29 35 25Q22 41 1 26"/></svg><span>Opti Academy</span><button id="homeBtn" onclick="home()" aria-label="Home">⌂ Home</button><button id="mode" onclick="menu()"></button></div>
+<button id="courses" onclick="picker()"><svg viewBox="0 0 24 24"><path d="M5 21V3q5-2 8 0t7 0v10q-4 2-7 0t-8 0"/></svg>Race courses</button>
+<div class="panel abs" id="windBar" title="Arrow points to the wind source. Your bow is straight up.">
+<div><small>Wind from</small><b id="windFrom"></b></div>
+<svg viewBox="-28 -28 56 56"><path d="M0-26L3-21H-3Z" fill="white" stroke="none"/><g id="windArrow"><path d="M0-21L13 2L4-2V18H-4V-2L-13 2Z" fill="currentColor" stroke="none"/></g></svg>
+<div><small id="knots"></small><b id="windSide"></b></div></div>
+<div class="abs row" id="man"><button id="Tack" onclick="assist('Tack')">Tack</button><button id="Gybe" onclick="assist('Gybe')">Gybe</button></div>
+<div class="abs row" id="actions"></div>
+<button id="protest" hidden class="abs" onclick="protestMenu()">Protest</button><div id="mission" class="abs panel"></div>
+<div id="stats" class="abs panel"></div>
+<button id="chart" class="abs panel" title="Expand course chart" onclick="this.classList.toggle('big')"><canvas id="map" width="640" height="640"></canvas></button><div class="abs panel" id="details"></div>
+<div class="abs panel" id="deck"></div><button class="abs" id="training" onclick="trainer()">Coaching</button><div class="abs row" id="steer"></div>
+<div class="abs panel row" id="coach"><strong id="cap"></strong><span id="tip"></span></div>
+<div class="abs panel" id="trim"><label for="sheet">Mainsheet <b id="angle"></b></label><div class="row"><button id="inBtn" aria-label="Sheet in">In</button><div class="track"><div id="tick"></div><input type="range" min="3" max="90" value="34" id="sheet"></div><button id="outBtn" aria-label="Ease sheet">Ease</button></div></div>
+<dialog id="box"></dialog>
+<button id="zoomReset" class="abs" hidden>Reset zoom</button><script src="game.js"></script><script src="fleet.js"></script><script src="traffic.js"></script><script src="race.js"></script><script src="boats.js"></script><script src="zoom.js"></script><script src="view.js"></script><script src="install.js"></script></html>
